@@ -1,1 +1,11 @@
-{"name":"coop-and-company","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"python3 -m http.server 4174 --bind 127.0.0.1 --directory dist","check":"node --check dist/game.js"}}
+{
+  "name": "coop-and-company",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 4174 --bind 127.0.0.1 --directory dist",
+    "check": "node --check dist/game.js && node --check dist/orders.js",
+    "test": "node --test"
+  }
+}
