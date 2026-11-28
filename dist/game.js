@@ -62,7 +62,7 @@ function render() {
   $('#pet').disabled = departing || state.phase !== 'fed';
   $('#pen').classList.toggle('fed', state.phase === 'fed' && !departing);
   $('#pen-label').textContent = departing ? '这一单，满满的爱 ♡' : { outside: '把小鸡拖到这里', hungry: '小肚子饿啦，来点玉米', fed: '吃饱啦，摸摸头就好', complete: '友谊订单全部完成 ♡' }[state.phase];
-  $('#hint').textContent = departing ? '咯咯哒！出去玩啦，下一只准备好' : { outside: '按住小鸡，拖进中间的围栏', hungry: '把玉米拖进围栏，或轻点「喂玉米」', fed: '点点小鸡的头，送它一份温柔', complete: '20 份友谊，换一个大大的拥抱' }[state.phase];
+  $('#hint').textContent = departing ? '吃饱啦！出去玩啦，下一只准备好' : { outside: '按住小鸡，拖进中间的围栏', hungry: '把玉米拖进围栏，或轻点「喂玉米」', fed: '点点小鸡的头，送它一份温柔', complete: '20 份友谊，换一个大大的拥抱' }[state.phase];
   if (departing) return;
   chick.hidden = complete;
   chick.innerHTML = `${chickenSVG(owner, state.count % 3)}<span class="action">${state.phase === 'outside' ? '拖我进围栏' : state.phase === 'hungry' ? '想吃玉米～' : '摸摸我的头 ♡'}</span>`;
